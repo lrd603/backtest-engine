@@ -1,0 +1,18 @@
+initial_cash: 100000.0
+commission_rate: 0.0003
+slippage: 0.0
+benchmark: true
+portfolio:
+  allow_short: false
+  max_gross_leverage: 1.0
+  initial_margin_rate: 1.0
+  maintenance_margin_rate: 0.25
+  enable_margin_call: false
+borrow:
+  enabled: false
+  annual_rate: 0.0
+execution:
+  type: market
+  liquidity:
+    enabled: false
+    max_participation_rate: 0.1
